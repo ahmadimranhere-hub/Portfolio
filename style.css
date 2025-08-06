@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+body{
+    background: linear-gradient(to right, #000428, #004e92);
+    color: white;
+    font-family: 'Black Ops One', cursive;
+}
+*{
+   
+   box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar{
+    width: 5px;
+    background-color: transparent;
+}
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(green, #00f5bc, darkcyan);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+}
+.navbar h2{
+    font-family: 'Black Ops One', cursive;
+    font-size: 2rem;
+    color: #00f5bc;
+    margin: 0;
+}
+.sec{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+.sec a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.list{
+    display:none;
+}
+.hero{
+    text-align: center;
+}
+.hero h1{
+    font-size: 5rem;
+     font-family: 'Black Ops One', cursive;
+    color: white;
+    margin: 0;
+}
+.hero h3,h4{
+    font-size: 2rem;
+    color: #00f5bc;
+    margin: 1rem 0;
+}
+.hero p{
+    font-size: 1.5rem;
+    color: white;
+    margin: auto;
+    width: 50%;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    color: #00f5bc;
+}
+.line{
+    width: 10%;
+    height: 2px;
+    background-color: white;
+}
+.about-header{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: 2rem 0;
+}
+.me{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    align-items: center;
+    gap: 2rem;
+}
+.pic{
+    width: 30%;
+    
+    position: relative;
+
+}
+.pic img{
+     border-radius: 15% 55% 63% 28% / 64% 33% 67% 36%;
+}
+.blob{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(52, 170, 143, 0.5);
+    border: 1px solid rgb(0, 245, 188);
+    position: absolute;
+    z-index: -1;
+     border-radius: 15% 55% 63% 28% / 64% 33% 67% 36%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: rotate 5s linear infinite;
+}
+@keyframes rotate{
+   from{
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to{
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+.pg{
+    width: 70%;
+    padding: 2rem;
+}
+.tech-header{
+    display: flex;
+    align-items: center;
+    gap:1rem;
+    margin: 2rem 0;
+    padding: 1rem;
+    color: beige;
+}
+.cards{
+    display: flex;
+    gap: 2rem;
+    width: 80%;
+    margin: auto;
+    flex-wrap: wrap;
+     margin-top: 20px;
+}
+.card{
+    display: flex;
+    width: 30%;
+      background-color: #1d1d1d;
+      border-radius: 5px;
+
+
+}  
+.cards{
+    display: flex;
+    gap: 1rem;
+    width: 80%;
+    margin: auto;
+    flex-wrap: wrap;
+     margin-top: 20px;
+
+}
+.cont{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 2rem 0;
+    
+}
+.cont h4{
+    color: white;
+    text-align: left;
+}
+form{
+    width: 50%;
+    margin: auto;
+    padding: 2rem;;
+}
+input{
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #1d1d1d;
+    color: white;
+}
+textarea{
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #1d1d1d;
+    color: white;
+}
+input:focus{
+   box-shadow: rgba(6, 24, 44, 0.4) 0, 245, 188 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08)  0, 245, 188px inset;
+}
+form button{
+    width: 100%;
+    padding: 1rem;
+    background-color: #00f5bc;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+.rocket{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    transform: rotate(-45deg);
+    animation: rocket 2s linear infinite alternate;
+}
+@keyframes rocket{
+    from{
+        transform: rotate(-45deg) translateY(0);
+    }
+    to{
+        transform: rotate(-45deg) translateY(-10px);
+    }
+}
+@media (max-width: 800px){
+    .me{
+        flex-direction: column;
+        align-items: center;
+    }
+    .pic{
+        width: 40%;
+        margin-bottom: 2rem;
+    }
+    .pg{
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px){
+  .card{
+    width:45%;
+  }
+   }
+@media (max-width: 600px){
+    .sec{
+        display: none;
+    }
+    
+    .list{
+        display: block;
+        cursor: pointer;
+    }
+
+    .navbar h1{
+        font-size: 1px;
+    }
+    .me pic{
+        width: 150px;
+        height: 150px;
+        margin-right: 0;
+    }
+    .me{
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+         width: 100%;
+        max-width: 400px;
+    
+    }
+    .me p{
+     font-size: 16px;
+     line-height: 1.6;  
+    }
+    .navbar{
+
+        align-items: center;
+        padding: 1rem;
+        font-size: small;
+    }
+}
+@media (max-width: 450px){
+  .card{
+    width:70%;
+  }
+  form{
+    width: 90%;
+  }
+   }
